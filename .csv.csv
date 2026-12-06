@@ -1,0 +1,16 @@
+Employee_ID,Gender,Age,Department,Job_Level,Salary,Tenure_Years,Attrition,Exit_Reason,Hire_Date,Exit_Date
+EMP_101,Female,26,Engineering,Junior,68000,1.5,Yes,Career Growth,2024-08-01,2026-02-01
+EMP_102,Male,34,Sales,Mid-Level,75000,4.2,No,Active,2022-04-15,
+EMP_103,Female,41,HR,Senior,92000,7.5,No,Active,2019-01-10,
+EMP_104,Male,24,Marketing,Junior,54000,1.1,Yes,Salary,2025-02-10,2026-03-15
+EMP_105,Non-Binary,29,Engineering,Mid-Level,88000,3,No,Active,2023-06-01,
+EMP_106,Female,37,Finance,Senior,105000,6.4,Yes,Work-Life Balance,2019-11-20,2026-04-12
+EMP_107,Male,48,Operations,Manager,118000,11.2,No,Active,2015-03-05,
+EMP_108,Female,28,Sales,Mid-Level,72000,2.3,Yes,Salary,2024-02-14,2026-05-30
+EMP_109,Male,31,Engineering,Mid-Level,91000,3.8,No,Active,2022-08-19,
+EMP_110,Female,53,HR,Director,135000,13,No,Active,2013-06-12,
+EMP_111,Male,27,Operations,Junior,58000,1.8,Yes,Relocation,2024-09-01,2026-06-20
+EMP_112,Female,35,Marketing,Mid-Level,79000,4.5,No,Active,2021-12-01,
+EMP_113,Male,39,Finance,Senior,102000,6.9,No,Active,2019-07-15,
+EMP_114,Female,25,Engineering,Junior,66000,1.4,Yes,Career Growth,2025-03-10,2026-07-28
+EMP_115,Male,44,Sales,Manager,112000,8.6,Yes,Work-Life Balance,2017-12-18,2026-08-22
